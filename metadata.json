@@ -1,0 +1,6 @@
+{
+  "name": "Volta Haus",
+  "description": "An interactive full-screen tour of the Volta Haus electric car showroom with photoreal dollhouse views, live lighting and cover switches, smooth walk transitions, minimap, and spec configurator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
